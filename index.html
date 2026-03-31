@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rudrani's Tic Tac Toe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+ 
+
+</head>
+<body>
+
+<h1>Rudrani's Tic Tac Toe</h1>
+<p>Built by Rudrani | First Year BTech Student </p>
+<div class="board" id="board">
+  <div class="cell" onclick="makeMove(0)"></div>
+  <div class="cell" onclick="makeMove(1)"></div>
+  <div class="cell" onclick="makeMove(2)"></div>
+  <div class="cell" onclick="makeMove(3)"></div>
+  <div class="cell" onclick="makeMove(4)"></div>
+  <div class="cell" onclick="makeMove(5)"></div>
+  <div class="cell" onclick="makeMove(6)"></div>
+  <div class="cell" onclick="makeMove(7)"></div>
+  <div class="cell" onclick="makeMove(8)"></div>
+</div>
+
+<h2 id="status">Player X's turn</h2>
+<button onclick="resetGame()">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
